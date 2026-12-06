@@ -1,0 +1,15 @@
+[build]
+  command = "npm run build"
+  publish = "dist/Preguntas"
+
+[build.environment]
+  # Node 16 ya no está en la imagen actual de Netlify; 18 + OpenSSL legacy cubre Angular 9
+  NODE_VERSION = "18"
+  NODE_OPTIONS = "--openssl-legacy-provider"
+  NPM_FLAGS = "--legacy-peer-deps"
+
+# Angular SPA: serve index.html for client-side routes
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
