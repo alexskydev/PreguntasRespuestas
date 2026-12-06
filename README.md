@@ -231,26 +231,6 @@ Más ayuda: `ng help` o la [documentación del Angular CLI](https://angular.io/c
 
 ---
 
-## Despliegue en Netlify (Import from GitHub)
-
-El repo incluye `netlify.toml` y `.npmrc` listos para continuous deploy (mismo patrón que Koala / BMICalculator):
-
-- Build: `npm run build`
-- Publish: `dist/Preguntas`
-- Node 18 + `NODE_OPTIONS=--openssl-legacy-provider`
-- SPA rewrite `/* → /index.html` (200)
-
-Cuando quieras publicarlo:
-
-1. Abre [Add new project](https://app.netlify.com/start) → **Import a Git repository** → **GitHub**.
-2. Elige `alexskydev/PreguntasRespuestas` (concede acceso a la App de Netlify si no aparece).
-3. Confirma que los build settings coinciden con `netlify.toml` y lanza el deploy.
-4. Omite “Quick setup” / AI agent salvo que lo quieras.
-
-Un push a la rama de producción vuelve a construir automáticamente. **Subir el código a GitHub no despliega solo**; el enlace a Netlify lo haces tú en el dashboard.
-
----
-
 ## Licencia / uso
 
 Proyecto privado de aprendizaje / demostración (`"private": true` en `package.json`).
